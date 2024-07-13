@@ -14,3 +14,7 @@
 
 - Note: The table of contents does not work in Journals. The date it is being read at the time is displayed.
   > A table of contents works for journal single pages.
+
+- Tip:
+  1. Ctrl-click to block-zoom (or open single journal)
+  1. Shift-click to open in sidebar
