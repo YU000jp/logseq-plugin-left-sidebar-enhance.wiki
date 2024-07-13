@@ -1,5 +1,3 @@
-# Introduction
-
 ## Table of Contents in left sidebar
 
 - The markdown headers (`#`,`##`,`###`,`####`,`#####`,`######`) in the page content are displayed there.
@@ -12,8 +10,9 @@
   1. Remove markdowns for the image.
   1. Remove strings matching the list in the plugin configuration using regular expressions.
 
-- Note: The table of contents does not work in Journals. The date it is being read at the time is displayed.
-  > A table of contents works for journal single pages.
+- Note:
+  1. The table of contents does not work in Journals. The date it is being read at the time is displayed.
+     > A table of contents works for journal single pages.
 
 - Tip:
   1. Ctrl-click to block-zoom (or open single journal)
