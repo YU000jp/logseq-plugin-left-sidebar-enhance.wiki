@@ -1,0 +1,16 @@
+# Introduction
+
+## Table of Contents in left sidebar
+
+- The markdown headers (`#`,`##`,`###`,`####`,`#####`,`######`) in the page content are displayed there.
+
+- Indicates the readable characters contained in the header.
+  1. Remove properties.
+  1. Remove `[[` and `]]]` if they are enclosed in `[` and `]]` anywhere in the string.
+  1. Remove `[` and `]`, if there is a link of the form `[]()` anywhere in the string, remove `[` and `]`.
+  1. If the number of characters exceeds 200, omit the rest.
+  1. Remove markdowns for the image.
+  1. Remove strings matching the list in the plugin configuration using regular expressions.
+
+- Note: The table of contents does not work in Journals. The date it is being read at the time is displayed.
+  > A table of contents works for journal single pages.
