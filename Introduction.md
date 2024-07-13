@@ -17,3 +17,18 @@
 - Tip:
   1. Ctrl-click to block-zoom (or open single journal)
   1. Shift-click to open in sidebar
+
+- Customise its style
+  - CSS sample:
+    ```CSS
+    #lse-toc-content {
+      &>h2 {
+        color: red;
+      }
+      &>h3 {
+        color: green;
+      }
+    }
+    ```
+  - Base CSS: https://github.com/YU000jp/logseq-plugin-left-sidebar-enhance/blob/main/src/toc.css
+  - CSS may not be applied depending on the level of detail. In such cases, "!important" should be added at the end.
