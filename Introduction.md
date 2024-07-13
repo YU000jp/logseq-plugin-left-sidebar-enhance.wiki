@@ -31,4 +31,4 @@
     }
     ```
   - Base code: https://github.com/YU000jp/logseq-plugin-left-sidebar-enhance/blob/main/src/toc.css
-  - CSS may not be applied depending on the level of detail. In such cases, "!important" should be added at the end.
+  - CSS may not be applied depending on the level of detail. In such cases, `!important` should be added at the end.
