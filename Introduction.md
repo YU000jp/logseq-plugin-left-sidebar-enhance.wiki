@@ -11,7 +11,7 @@
   1. Remove strings matching the list in the plugin configuration using regular expressions.
 
 - Note:
-  1. The table of contents does not work in Journals. The date it is being read at the time is displayed.
+  1. The table of contents does not work in Journals. Dates it is being read at the time is displayed.
      > A table of contents works for journal single pages.
 
 - Tip:
